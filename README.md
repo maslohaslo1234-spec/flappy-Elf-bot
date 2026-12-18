@@ -24,7 +24,7 @@ Come say hi and test Flappy Elf in my public Slack channel:
 ## Built With
 - **TypeScript** & **Node.js**
 - **Slack Bolt SDK** (`@slack/bolt`) & **`@vercel/slack-bolt`**
-- **Vercel** (serverless hosting)
+- **Hack Club Nest** (24/7 Debian Linux container running via `systemd` service)
 - **Piskel** (hand-drawn 16×16 pixel-art bot icon)
 
 

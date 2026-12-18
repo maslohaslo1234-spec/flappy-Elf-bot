@@ -138,7 +138,7 @@ app.message(async ({ message, say }) => {
     await say(
       "🎅 Did someone say *Flappy*? Check out my creator's Advent Day 2 game *Flappy Santa*: https://maslohaslo.itch.io/flappy-santa 🎮"
     );
-  } else if (text.includes("maslo") || text.includes("butter")) {
+  } else if (text.includes("maslo")) {
     await say("🧈 *MasloHaslo Protocol Activated!* Extra butter added to Santa's sleigh!");
   } else if (text.includes("ho ho ho")) {
     await say("🧝‍♂️ Ho ho ho! The elves are working overtime in the workshop!");

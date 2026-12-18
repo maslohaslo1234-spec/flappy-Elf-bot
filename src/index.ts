@@ -1,20 +1,25 @@
 import { config } from "dotenv";
 import { App } from "@slack/bolt";
+import { VercelReceiver } from "@vercel/slack-bolt";
 
 config();
+
+const receiver = new VercelReceiver();
 
 const app = new App({
   token: process.env.SLACK_BOT_TOKEN!,
   signingSecret: process.env.SLACK_SIGNING_SECRET!,
+  receiver,
+  deferInitialization: true,
 });
 
 const GIFTS = [
-  "🧈 A golden block of encrypted Maslo-Butter!",
+  "🧈 A golden block of encrypted Maslo!",
   "🕹️ A VIP ticket to play *Flappy Santa*! 👉 https://maslohaslo.itch.io/flappy-santa",
+  "📡 A custom NFC Flappy Santa game card! 👉 https://github.com/maslohaslo1234-spec/NFC-Card",
   "🧦 Warm Hack Club Christmas coding socks!",
   "🍪 A tray of fresh-baked gingerbread cookies straight from Santa's oven!",
   "🛷 Nitro-boosted reindeer sleigh upgrade!",
-  "📡 A custom NFC Flappy Santa game card! 👉 https://github.com/maslohaslo1234-spec/NFC-Card",
 ] as const;
 
 let snowballsThrown = 0;
@@ -140,8 +145,4 @@ app.message(async ({ message, say }) => {
   }
 });
 
-(async () => {
-  await app.start(process.env.PORT || 3000);
-
-  app.logger.info("⚡️ Flappy Elf is running!");
-})();
+export default { fetch: receiver.fetch };

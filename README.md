@@ -25,3 +25,6 @@ Whenever a new Hack Clubber joins `#maslo-north-pole`, Flappy Elf welcomes them 
 - **Slack Bolt SDK** (`@slack/bolt`) & **`@vercel/slack-bolt`**
 - **Vercel** (serverless hosting)
 - **Piskel** (hand-drawn 16×16 pixel-art bot icon)
+
+
+> *Note: I Followed the Hack Club Advent Day 4 tutorial and I used AI to help write and debug the TypeScript code.*

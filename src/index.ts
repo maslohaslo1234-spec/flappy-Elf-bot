@@ -47,13 +47,13 @@ app.event("member_joined_channel", async ({ event, say, client }) => {
   if (event.channel !== process.env.CHANNEL_ID!) return;
 
   const result = await say({
-    text: `🎄 Ho ho ho! Welcome <@${event.user}> to <#${event.channel}> — Santa's North Pole workshop!`,
+    text: `🎄 Ho ho ho! Welcome <@${event.user}> to <#${event.channel}> - Santa's North Pole workshop!`,
     blocks: [
       {
         type: "section",
         text: {
           type: "mrkdwn",
-          text: `🎄 *Ho ho ho!* Welcome <@${event.user}> to <#${event.channel}> — Santa's North Pole workshop! 🧝‍♂️✨\nPick a festive action below:`,
+          text: `🎄 *Ho ho ho!* Welcome <@${event.user}> to <#${event.channel}> - Santa's North Pole workshop! 🧝‍♂️✨\nPick a festive action below:`,
         },
       },
       {
